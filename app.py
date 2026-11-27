@@ -20,26 +20,6 @@ SAVE_IMAGES = os.getenv("SAVE_IMAGES", "0") == "1"
 MIN_SCAN_SECONDS = 4
 
 st.set_page_config(page_title="Skin AI", page_icon="🧴", layout="centered")
-
-
-# Hide Streamlit branding and footer
-st.markdown("""
-<style>
-#MainMenu {visibility: hidden;}
-footer {visibility: hidden;}
-header {visibility: hidden;}
-
-.stAppDeployButton {
-    display: none;
-}
-
-[data-testid="stToolbar"] {
-    visibility: hidden;
-}
-
-</style>
-""", unsafe_allow_html=True)
-
 ui.inject_css()
 
 if not (hasattr(products, "save_photo") and hasattr(products, "image_src") and hasattr(ui, "product_grid_html")):
