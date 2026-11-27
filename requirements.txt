@@ -1,0 +1,10 @@
+streamlit>=1.40
+opencv-python-headless<5
+numpy
+pillow
+pandas
+plotly
+transformers
+huggingface_hub
+onnxruntime
+# torch + torchvision: install separately for your GPU (see setup.bat / README)

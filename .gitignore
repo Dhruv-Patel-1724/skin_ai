@@ -1,0 +1,32 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache / compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+admin_password.txt
+.streamlit/secrets.toml
+.streamlit/secrets.toml.*
+
+# Private customer scan records and uploaded customer photos
+data/records.csv
+data/images/
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
