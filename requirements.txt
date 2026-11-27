@@ -7,4 +7,7 @@ plotly
 transformers
 huggingface_hub
 onnxruntime
+torch
+torchvision
+
 # torch + torchvision: install separately for your GPU (see setup.bat / README)
